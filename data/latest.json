@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-28T08:12+09:00",
+  "collected_at": "2026-11-29T08:00+09:00",
   "stocks": {
     "E1": {
       "status": "ok",
@@ -128,16 +128,16 @@
   "term_sofr_3m": {
     "status": "ok",
     "name": "CME Term SOFR 3M",
-    "date": "2026-11-25",
-    "value": 4.22293,
-    "prev_value": 4.20967,
-    "change": 0.01326,
+    "date": "2026-11-27",
+    "value": 4.20743,
+    "prev_value": 4.22293,
+    "change": -0.0155,
     "source": "https://www.global-rates.com/en/interest-rates/cme-term-sofr/2/term-sofr-interest-3-months/"
   },
   "disclosures": {
     "status": "ok",
-    "from": "20261125",
-    "to": "20261128",
+    "from": "20261126",
+    "to": "20261129",
     "items": [
       {
         "company": "INVENI",
@@ -215,13 +215,6 @@
         "report": "대규모기업집단현황공시[분기별공시(개별회사용)]",
         "date": "20261126",
         "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000036"
-      },
-      {
-        "company": "LS",
-        "stock_code": "006260",
-        "report": "대규모기업집단현황공시[분기별공시(대표회사용)]",
-        "date": "20261125",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000760"
       }
     ]
   }
