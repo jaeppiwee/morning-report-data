@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-29T08:00+09:00",
+  "collected_at": "2026-11-30T08:05+09:00",
   "stocks": {
     "E1": {
       "status": "ok",
@@ -115,11 +115,11 @@
   "fx": {
     "status": "ok",
     "name": "USD/KRW 매매기준율",
-    "notice_date": "26.11.27",
-    "value": 1342.7,
+    "notice_date": "26.11.30",
+    "value": 1341.1,
     "source": "http://www.smbs.biz/ExRate/StdExRate.jsp",
-    "prev_value": 1343.9,
-    "change": -1.2
+    "prev_value": 1342.7,
+    "change": -1.6
   },
   "diesel": {
     "status": "error",
@@ -136,8 +136,8 @@
   },
   "disclosures": {
     "status": "ok",
-    "from": "20261126",
-    "to": "20261129",
+    "from": "20261127",
+    "to": "20261130",
     "items": [
       {
         "company": "INVENI",
@@ -180,41 +180,6 @@
         "report": "대규모기업집단현황공시[분기별공시(개별회사용)]",
         "date": "20261127",
         "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000148"
-      },
-      {
-        "company": "엘에스일렉트릭",
-        "stock_code": "010120",
-        "report": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-        "date": "20261126",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000816"
-      },
-      {
-        "company": "E1",
-        "stock_code": "017940",
-        "report": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-        "date": "20261126",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000555"
-      },
-      {
-        "company": "LS머트리얼즈",
-        "stock_code": "417200",
-        "report": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-        "date": "20261126",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000522"
-      },
-      {
-        "company": "LS네트웍스",
-        "stock_code": "000680",
-        "report": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-        "date": "20261126",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000397"
-      },
-      {
-        "company": "INVENI",
-        "stock_code": "015360",
-        "report": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-        "date": "20261126",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000036"
       }
     ]
   }
