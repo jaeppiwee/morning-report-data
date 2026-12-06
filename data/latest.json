@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-05T08:14+09:00",
+  "collected_at": "2026-12-06T12:18+09:00",
   "stocks": {
     "E1": {
       "status": "ok",
@@ -128,16 +128,16 @@
   "term_sofr_3m": {
     "status": "ok",
     "name": "CME Term SOFR 3M",
-    "date": "2026-12-03",
-    "value": 4.28311,
-    "prev_value": 4.2652,
-    "change": 0.01791,
+    "date": "2026-12-04",
+    "value": 4.27758,
+    "prev_value": 4.28311,
+    "change": -0.00553,
     "source": "https://www.global-rates.com/en/interest-rates/cme-term-sofr/2/term-sofr-interest-3-months/"
   },
   "disclosures": {
     "status": "ok",
-    "from": "20261202",
-    "to": "20261205",
+    "from": "20261203",
+    "to": "20261206",
     "items": [
       {
         "company": "LS증권",
