@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-11T20:36+09:00",
+  "collected_at": "2026-12-12T20:52+09:00",
   "stocks": {
     "E1": {
       "status": "ok",
@@ -128,16 +128,16 @@
   "term_sofr_3m": {
     "status": "ok",
     "name": "CME Term SOFR 3M",
-    "date": "2026-12-10",
-    "value": 4.29514,
-    "prev_value": 4.2846,
-    "change": 0.01054,
+    "date": "2026-12-11",
+    "value": 4.29472,
+    "prev_value": 4.29514,
+    "change": -0.00042,
     "source": "https://www.global-rates.com/en/interest-rates/cme-term-sofr/2/term-sofr-interest-3-months/"
   },
   "disclosures": {
     "status": "ok",
-    "from": "20261208",
-    "to": "20261211",
+    "from": "20261209",
+    "to": "20261212",
     "items": [
       {
         "company": "LS",
@@ -222,13 +222,6 @@
         "report": "최대주주등소유주식변동신고서",
         "date": "20261209",
         "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800332"
-      },
-      {
-        "company": "SK가스",
-        "stock_code": "018670",
-        "report": "최대주주등소유주식변동신고서",
-        "date": "20261208",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800675"
       }
     ]
   }
