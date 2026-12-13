@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-12T20:52+09:00",
+  "collected_at": "2026-12-13T18:41+09:00",
   "stocks": {
     "E1": {
       "status": "ok",
@@ -136,8 +136,8 @@
   },
   "disclosures": {
     "status": "ok",
-    "from": "20261209",
-    "to": "20261212",
+    "from": "20261210",
+    "to": "20261213",
     "items": [
       {
         "company": "LS",
@@ -215,13 +215,6 @@
         "report": "최대주주등소유주식변동신고서",
         "date": "20261210",
         "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800509"
-      },
-      {
-        "company": "SK가스",
-        "stock_code": "018670",
-        "report": "최대주주등소유주식변동신고서",
-        "date": "20261209",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800332"
       }
     ]
   }
