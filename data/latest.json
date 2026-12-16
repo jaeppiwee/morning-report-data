@@ -1,114 +1,114 @@
 {
-  "collected_at": "2026-12-16T01:04+09:00",
+  "collected_at": "2026-12-16T18:52+09:00",
   "stocks": {
     "E1": {
       "status": "ok",
-      "date": "2026-12-15",
-      "close": 74000.0,
-      "prev_close": 76500.0,
-      "change": -2500.0,
-      "change_pct": -3.27,
+      "date": "2026-12-16",
+      "close": 73500.0,
+      "prev_close": 74000.0,
+      "change": -500.0,
+      "change_pct": -0.68,
       "source": "https://finance.naver.com/item/sise.naver?code=017940"
     },
     "LS네트웍스": {
       "status": "ok",
-      "date": "2026-12-15",
-      "close": 2345.0,
-      "prev_close": 2355.0,
-      "change": -10.0,
-      "change_pct": -0.42,
+      "date": "2026-12-16",
+      "close": 2290.0,
+      "prev_close": 2345.0,
+      "change": -55.0,
+      "change_pct": -2.35,
       "source": "https://finance.naver.com/item/sise.naver?code=000680"
     },
     "LS증권": {
       "status": "ok",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "close": 5520.0,
-      "prev_close": 5780.0,
-      "change": -260.0,
-      "change_pct": -4.5,
+      "prev_close": 5520.0,
+      "change": 0.0,
+      "change_pct": 0.0,
       "source": "https://finance.naver.com/item/sise.naver?code=078020"
     },
     "LS": {
       "status": "ok",
-      "date": "2026-12-15",
-      "close": 220500.0,
-      "prev_close": 220000.0,
+      "date": "2026-12-16",
+      "close": 221000.0,
+      "prev_close": 220500.0,
       "change": 500.0,
       "change_pct": 0.23,
       "source": "https://finance.naver.com/item/sise.naver?code=006260"
     },
     "LS ELECTRIC": {
       "status": "ok",
-      "date": "2026-12-15",
-      "close": 145100.0,
-      "prev_close": 142800.0,
-      "change": 2300.0,
-      "change_pct": 1.61,
+      "date": "2026-12-16",
+      "close": 148400.0,
+      "prev_close": 145100.0,
+      "change": 3300.0,
+      "change_pct": 2.27,
       "source": "https://finance.naver.com/item/sise.naver?code=010120"
     },
     "LS에코에너지": {
       "status": "ok",
-      "date": "2026-12-15",
-      "close": 41200.0,
-      "prev_close": 40700.0,
-      "change": 500.0,
-      "change_pct": 1.23,
+      "date": "2026-12-16",
+      "close": 41300.0,
+      "prev_close": 41200.0,
+      "change": 100.0,
+      "change_pct": 0.24,
       "source": "https://finance.naver.com/item/sise.naver?code=229640"
     },
     "LS마린솔루션": {
       "status": "ok",
-      "date": "2026-12-15",
-      "close": 22650.0,
+      "date": "2026-12-16",
+      "close": 22550.0,
       "prev_close": 22650.0,
-      "change": 0.0,
-      "change_pct": 0.0,
+      "change": -100.0,
+      "change_pct": -0.44,
       "source": "https://finance.naver.com/item/sise.naver?code=060370"
     },
     "가온전선": {
       "status": "ok",
-      "date": "2026-12-15",
-      "close": 233000.0,
-      "prev_close": 240000.0,
-      "change": -7000.0,
-      "change_pct": -2.92,
+      "date": "2026-12-16",
+      "close": 238500.0,
+      "prev_close": 233000.0,
+      "change": 5500.0,
+      "change_pct": 2.36,
       "source": "https://finance.naver.com/item/sise.naver?code=000500"
     },
     "LS머트리얼즈": {
       "status": "ok",
-      "date": "2026-12-15",
-      "close": 10470.0,
-      "prev_close": 10340.0,
-      "change": 130.0,
-      "change_pct": 1.26,
+      "date": "2026-12-16",
+      "close": 10520.0,
+      "prev_close": 10470.0,
+      "change": 50.0,
+      "change_pct": 0.48,
       "source": "https://finance.naver.com/item/sise.naver?code=417200"
     },
     "예스코홀딩스": {
       "status": "ok",
-      "date": "2026-12-15",
-      "close": 12940.0,
-      "prev_close": 13100.0,
-      "change": -160.0,
-      "change_pct": -1.22,
+      "date": "2026-12-16",
+      "close": 12930.0,
+      "prev_close": 12940.0,
+      "change": -10.0,
+      "change_pct": -0.08,
       "source": "https://finance.naver.com/item/sise.naver?code=015360"
     }
   },
   "indexes": {
     "코스피": {
       "status": "ok",
-      "date": "2026-12-15",
-      "close": 5010.04,
-      "prev_close": 5131.24,
-      "change": -121.2,
-      "change_pct": -2.36,
+      "date": "2026-12-16",
+      "close": 5039.69,
+      "prev_close": 5010.04,
+      "change": 29.65,
+      "change_pct": 0.59,
       "source": "https://finance.naver.com/item/sise.naver?code=KOSPI"
     },
     "코스닥": {
       "status": "ok",
-      "date": "2026-12-15",
-      "close": 740.52,
-      "prev_close": 734.17,
-      "change": 6.35,
-      "change_pct": 0.86,
+      "date": "2026-12-16",
+      "close": 732.52,
+      "prev_close": 740.52,
+      "change": -8.0,
+      "change_pct": -1.08,
       "source": "https://finance.naver.com/item/sise.naver?code=KOSDAQ"
     }
   },
@@ -128,10 +128,10 @@
   "term_sofr_3m": {
     "status": "ok",
     "name": "CME Term SOFR 3M",
-    "date": "2026-12-14",
-    "value": 4.29453,
-    "prev_value": 4.29472,
-    "change": -0.00019,
+    "date": "2026-12-15",
+    "value": 4.31304,
+    "prev_value": 4.29453,
+    "change": 0.01851,
     "source": "https://www.global-rates.com/en/interest-rates/cme-term-sofr/2/term-sofr-interest-3-months/"
   },
   "disclosures": {
@@ -139,6 +139,48 @@
     "from": "20261213",
     "to": "20261216",
     "items": [
+      {
+        "company": "LS에코에너지",
+        "stock_code": "229640",
+        "report": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+        "date": "20261216",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801586"
+      },
+      {
+        "company": "LS에코에너지",
+        "stock_code": "229640",
+        "report": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+        "date": "20261216",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801592"
+      },
+      {
+        "company": "SK가스",
+        "stock_code": "018670",
+        "report": "최대주주등소유주식변동신고서",
+        "date": "20261216",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800870"
+      },
+      {
+        "company": "LS증권",
+        "stock_code": "078020",
+        "report": "주주명부폐쇄기간또는기준일설정",
+        "date": "20261216",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900856"
+      },
+      {
+        "company": "LS에코에너지",
+        "stock_code": "229640",
+        "report": "주주명부폐쇄기간또는기준일설정",
+        "date": "20261216",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800644"
+      },
+      {
+        "company": "LS머트리얼즈",
+        "stock_code": "417200",
+        "report": "주주명부폐쇄기간또는기준일설정",
+        "date": "20261216",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900560"
+      },
       {
         "company": "LS네트웍스",
         "stock_code": "000680",
