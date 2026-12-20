@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-19T10:23+09:00",
+  "collected_at": "2026-12-20T10:05+09:00",
   "stocks": {
     "E1": {
       "status": "ok",
@@ -128,16 +128,16 @@
   "term_sofr_3m": {
     "status": "ok",
     "name": "CME Term SOFR 3M",
-    "date": "2026-12-17",
-    "value": 4.32444,
-    "prev_value": 4.31654,
-    "change": 0.0079,
+    "date": "2026-12-18",
+    "value": 4.33017,
+    "prev_value": 4.32444,
+    "change": 0.00573,
     "source": "https://www.global-rates.com/en/interest-rates/cme-term-sofr/2/term-sofr-interest-3-months/"
   },
   "disclosures": {
     "status": "ok",
-    "from": "20261216",
-    "to": "20261219",
+    "from": "20261217",
+    "to": "20261220",
     "items": [
       {
         "company": "LS",
@@ -145,48 +145,6 @@
         "report": "풍문또는보도에대한해명(미확정)(자회사의 주요경영사항)",
         "date": "20261218",
         "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800944"
-      },
-      {
-        "company": "LS에코에너지",
-        "stock_code": "229640",
-        "report": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
-        "date": "20261216",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801586"
-      },
-      {
-        "company": "LS에코에너지",
-        "stock_code": "229640",
-        "report": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
-        "date": "20261216",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801592"
-      },
-      {
-        "company": "SK가스",
-        "stock_code": "018670",
-        "report": "최대주주등소유주식변동신고서",
-        "date": "20261216",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800870"
-      },
-      {
-        "company": "LS증권",
-        "stock_code": "078020",
-        "report": "주주명부폐쇄기간또는기준일설정",
-        "date": "20261216",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900856"
-      },
-      {
-        "company": "LS에코에너지",
-        "stock_code": "229640",
-        "report": "주주명부폐쇄기간또는기준일설정",
-        "date": "20261216",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800644"
-      },
-      {
-        "company": "LS머트리얼즈",
-        "stock_code": "417200",
-        "report": "주주명부폐쇄기간또는기준일설정",
-        "date": "20261216",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900560"
       }
     ]
   }
