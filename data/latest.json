@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-25T11:38+09:00",
+  "collected_at": "2026-12-26T11:24+09:00",
   "stocks": {
     "E1": {
       "status": "ok",
@@ -128,16 +128,16 @@
   "term_sofr_3m": {
     "status": "ok",
     "name": "CME Term SOFR 3M",
-    "date": "2026-12-23",
-    "value": 4.36571,
-    "prev_value": 4.3435,
-    "change": 0.02221,
+    "date": "2026-12-24",
+    "value": 4.36776,
+    "prev_value": 4.36571,
+    "change": 0.00205,
     "source": "https://www.global-rates.com/en/interest-rates/cme-term-sofr/2/term-sofr-interest-3-months/"
   },
   "disclosures": {
     "status": "ok",
-    "from": "20261222",
-    "to": "20261225",
+    "from": "20261223",
+    "to": "20261226",
     "items": [
       {
         "company": "LS",
@@ -173,20 +173,6 @@
         "report": "동일인등출자계열회사와의상품ㆍ용역거래",
         "date": "20261223",
         "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000259"
-      },
-      {
-        "company": "LS",
-        "stock_code": "006260",
-        "report": "[기재정정]타법인주식및출자증권취득결정(자회사의 주요경영사항)",
-        "date": "20261222",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800898"
-      },
-      {
-        "company": "SK가스",
-        "stock_code": "018670",
-        "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-        "date": "20261222",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000177"
       }
     ]
   }
