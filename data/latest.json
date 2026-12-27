@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-26T11:24+09:00",
+  "collected_at": "2026-12-27T10:39+09:00",
   "stocks": {
     "E1": {
       "status": "ok",
@@ -136,8 +136,8 @@
   },
   "disclosures": {
     "status": "ok",
-    "from": "20261223",
-    "to": "20261226",
+    "from": "20261224",
+    "to": "20261227",
     "items": [
       {
         "company": "LS",
@@ -145,34 +145,6 @@
         "report": "[기재정정]단일판매ㆍ공급계약체결",
         "date": "20261224",
         "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800608"
-      },
-      {
-        "company": "LS네트웍스",
-        "stock_code": "000680",
-        "report": "주식소각결정",
-        "date": "20261223",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800864"
-      },
-      {
-        "company": "LS",
-        "stock_code": "006260",
-        "report": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
-        "date": "20261223",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800514"
-      },
-      {
-        "company": "엘에스일렉트릭",
-        "stock_code": "010120",
-        "report": "[기재정정]단일판매ㆍ공급계약체결",
-        "date": "20261223",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800475"
-      },
-      {
-        "company": "가온전선",
-        "stock_code": "000500",
-        "report": "동일인등출자계열회사와의상품ㆍ용역거래",
-        "date": "20261223",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000259"
       }
     ]
   }
