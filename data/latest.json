@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-31T11:49+09:00",
+  "collected_at": "2027-01-01T11:49+09:00",
   "stocks": {
     "E1": {
       "status": "ok",
@@ -128,16 +128,16 @@
   "term_sofr_3m": {
     "status": "ok",
     "name": "CME Term SOFR 3M",
-    "date": "2026-12-29",
-    "value": 4.3656,
-    "prev_value": 4.36874,
-    "change": -0.00314,
+    "date": "2026-12-30",
+    "value": 4.38256,
+    "prev_value": 4.3656,
+    "change": 0.01696,
     "source": "https://www.global-rates.com/en/interest-rates/cme-term-sofr/2/term-sofr-interest-3-months/"
   },
   "disclosures": {
     "status": "ok",
-    "from": "20261228",
-    "to": "20261231",
+    "from": "20261229",
+    "to": "20270101",
     "items": [
       {
         "company": "INVENI",
